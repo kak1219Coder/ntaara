@@ -1,0 +1,59 @@
+<div class="skills-container">
+    <div class="container">
+        <div class="skills-header slide-up">
+            <h1 class="gradient-text">Skills & Expertise</h1>
+            <p class="skills-subtitle">Technologies and competencies I work with</p>
+        </div>
+
+        @if (isLoading) {
+        <div class="loading-state">
+            <div class="spinner-large"></div>
+            <p>Loading skills...</p>
+        </div>
+        } @else {
+        @if (technicalSkills.length > 0) {
+        <section class="skills-section">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                @for (skill of technicalSkills; track skill.id) {
+                <div class="skill-card card fade-in">
+                    <div class="skill-header">
+                        <h3 class="skill-name">{{ skill.name }}</h3>
+                        <span class="skill-level">{{ skill.proficiency_level }}%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" [style.width.%]="skill.proficiency_level"></div>
+                    </div>
+                </div>
+                }
+            </div>
+        </section>
+        }
+
+        @if (softSkills.length > 0) {
+        <section class="skills-section">
+            <h2 class="section-title">Soft Skills</h2>
+            <div class="skills-grid">
+                @for (skill of softSkills; track skill.id) {
+                <div class="skill-card card fade-in">
+                    <div class="skill-header">
+                        <h3 class="skill-name">{{ skill.name }}</h3>
+                        <span class="skill-level">{{ skill.proficiency_level }}%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" [style.width.%]="skill.proficiency_level"></div>
+                    </div>
+                </div>
+                }
+            </div>
+        </section>
+        }
+
+        @if (technicalSkills.length === 0 && softSkills.length === 0) {
+        <div class="empty-state">
+            <p>No skills to display yet.</p>
+        </div>
+        }
+        }
+    </div>
+</div>
