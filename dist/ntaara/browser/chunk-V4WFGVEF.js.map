@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/features/admin/auth/login/login.ts", "src/app/features/admin/auth/login/login.html"],
+  "sourcesContent": ["import { Component } from '@angular/core';\n\n@Component({\n  selector: 'app-login',\n  imports: [],\n  templateUrl: './login.html',\n  styleUrl: './login.scss',\n})\nexport class LoginComponent {\n\n}\n", "<p>login works!</p>\n"],
+  "mappings": ";;;;;;;;;;;;AAQM,IAAO,iBAAP,MAAO,gBAAc;;qCAAd,iBAAc;EAAA;yEAAd,iBAAc,WAAA,CAAA,CAAA,WAAA,CAAA,GAAA,OAAA,GAAA,MAAA,GAAA,UAAA,SAAA,wBAAA,IAAA,KAAA;AAAA,QAAA,KAAA,GAAA;ACR3B,MAAA,4BAAA,GAAA,GAAA;AAAG,MAAA,iBAAA,GAAA,cAAA;AAAY,MAAA,0BAAA;;;;;sEDQF,gBAAc,CAAA;UAN1B;uBACW,aAAW,SACZ,CAAA,GAAE,UAAA,wBAAA,CAAA;;;;6EAIA,gBAAc,EAAA,WAAA,kBAAA,UAAA,8CAAA,YAAA,EAAA,CAAA;AAAA,GAAA;",
+  "names": []
+}

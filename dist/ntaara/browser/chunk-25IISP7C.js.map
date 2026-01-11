@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/features/visitor/projects/project-detail/project-detail.ts", "src/app/features/visitor/projects/project-detail/project-detail.html"],
+  "sourcesContent": ["import { Component } from '@angular/core';\n\n@Component({\n  selector: 'app-project-detail',\n  imports: [],\n  templateUrl: './project-detail.html',\n  styleUrl: './project-detail.scss',\n})\nexport class ProjectDetailComponent {\n\n}\n", "<p>project-detail works!</p>\n"],
+  "mappings": ";;;;;;;;;;;;AAQM,IAAO,yBAAP,MAAO,wBAAsB;;qCAAtB,yBAAsB;EAAA;yEAAtB,yBAAsB,WAAA,CAAA,CAAA,oBAAA,CAAA,GAAA,OAAA,GAAA,MAAA,GAAA,UAAA,SAAA,gCAAA,IAAA,KAAA;AAAA,QAAA,KAAA,GAAA;ACRnC,MAAA,4BAAA,GAAA,GAAA;AAAG,MAAA,iBAAA,GAAA,uBAAA;AAAqB,MAAA,0BAAA;;;;;sEDQX,wBAAsB,CAAA;UANlC;uBACW,sBAAoB,SACrB,CAAA,GAAE,UAAA,iCAAA,CAAA;;;;6EAIA,wBAAsB,EAAA,WAAA,0BAAA,UAAA,sEAAA,YAAA,EAAA,CAAA;AAAA,GAAA;",
+  "names": []
+}

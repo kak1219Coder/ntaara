@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/features/visitor/skills/skills.ts", "src/app/features/visitor/skills/skills.html"],
+  "sourcesContent": ["import { Component } from '@angular/core';\n\n@Component({\n  selector: 'app-skills',\n  imports: [],\n  templateUrl: './skills.html',\n  styleUrl: './skills.scss',\n})\nexport class SkillsComponent {\n\n}\n", "<p>skills works!</p>\n"],
+  "mappings": ";;;;;;;;;;;;AAQM,IAAO,kBAAP,MAAO,iBAAe;;qCAAf,kBAAe;EAAA;yEAAf,kBAAe,WAAA,CAAA,CAAA,YAAA,CAAA,GAAA,OAAA,GAAA,MAAA,GAAA,UAAA,SAAA,yBAAA,IAAA,KAAA;AAAA,QAAA,KAAA,GAAA;ACR5B,MAAA,4BAAA,GAAA,GAAA;AAAG,MAAA,iBAAA,GAAA,eAAA;AAAa,MAAA,0BAAA;;;;;sEDQH,iBAAe,CAAA;UAN3B;uBACW,cAAY,SACb,CAAA,GAAE,UAAA,yBAAA,CAAA;;;;6EAIA,iBAAe,EAAA,WAAA,mBAAA,UAAA,6CAAA,YAAA,EAAA,CAAA;AAAA,GAAA;",
+  "names": []
+}

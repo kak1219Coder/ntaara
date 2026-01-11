@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/features/admin/skills-management/skills-management.ts", "src/app/features/admin/skills-management/skills-management.html"],
+  "sourcesContent": ["import { Component } from '@angular/core';\n\n@Component({\n  selector: 'app-skills-management',\n  imports: [],\n  templateUrl: './skills-management.html',\n  styleUrl: './skills-management.scss',\n})\nexport class SkillsManagementComponent {\n\n}\n", "<p>skills-management works!</p>\n"],
+  "mappings": ";;;;;;;;;;;;AAQM,IAAO,4BAAP,MAAO,2BAAyB;;qCAAzB,4BAAyB;EAAA;yEAAzB,4BAAyB,WAAA,CAAA,CAAA,uBAAA,CAAA,GAAA,OAAA,GAAA,MAAA,GAAA,UAAA,SAAA,mCAAA,IAAA,KAAA;AAAA,QAAA,KAAA,GAAA;ACRtC,MAAA,4BAAA,GAAA,GAAA;AAAG,MAAA,iBAAA,GAAA,0BAAA;AAAwB,MAAA,0BAAA;;;;;sEDQd,2BAAyB,CAAA;UANrC;uBACW,yBAAuB,SACxB,CAAA,GAAE,UAAA,oCAAA,CAAA;;;;6EAIA,2BAAyB,EAAA,WAAA,6BAAA,UAAA,iEAAA,YAAA,EAAA,CAAA;AAAA,GAAA;",
+  "names": []
+}

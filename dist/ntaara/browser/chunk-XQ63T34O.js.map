@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/features/visitor/projects/project-list/project-list.ts", "src/app/features/visitor/projects/project-list/project-list.html"],
+  "sourcesContent": ["import { Component } from '@angular/core';\n\n@Component({\n  selector: 'app-project-list',\n  imports: [],\n  templateUrl: './project-list.html',\n  styleUrl: './project-list.scss',\n})\nexport class ProjectListComponent {\n\n}\n", "<p>project-list works!</p>\n"],
+  "mappings": ";;;;;;;;;;;;AAQM,IAAO,uBAAP,MAAO,sBAAoB;;qCAApB,uBAAoB;EAAA;yEAApB,uBAAoB,WAAA,CAAA,CAAA,kBAAA,CAAA,GAAA,OAAA,GAAA,MAAA,GAAA,UAAA,SAAA,8BAAA,IAAA,KAAA;AAAA,QAAA,KAAA,GAAA;ACRjC,MAAA,4BAAA,GAAA,GAAA;AAAG,MAAA,iBAAA,GAAA,qBAAA;AAAmB,MAAA,0BAAA;;;;;sEDQT,sBAAoB,CAAA;UANhC;uBACW,oBAAkB,SACnB,CAAA,GAAE,UAAA,+BAAA,CAAA;;;;6EAIA,sBAAoB,EAAA,WAAA,wBAAA,UAAA,kEAAA,YAAA,EAAA,CAAA;AAAA,GAAA;",
+  "names": []
+}

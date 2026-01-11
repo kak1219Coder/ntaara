@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/features/visitor/services/services.ts", "src/app/features/visitor/services/services.html"],
+  "sourcesContent": ["import { Component } from '@angular/core';\n\n@Component({\n  selector: 'app-services',\n  imports: [],\n  templateUrl: './services.html',\n  styleUrl: './services.scss',\n})\nexport class ServicesComponent {\n\n}\n", "<p>services works!</p>\n"],
+  "mappings": ";;;;;;;;;;;;AAQM,IAAO,oBAAP,MAAO,mBAAiB;;qCAAjB,oBAAiB;EAAA;yEAAjB,oBAAiB,WAAA,CAAA,CAAA,cAAA,CAAA,GAAA,OAAA,GAAA,MAAA,GAAA,UAAA,SAAA,2BAAA,IAAA,KAAA;AAAA,QAAA,KAAA,GAAA;ACR9B,MAAA,4BAAA,GAAA,GAAA;AAAG,MAAA,iBAAA,GAAA,iBAAA;AAAe,MAAA,0BAAA;;;;;sEDQL,mBAAiB,CAAA;UAN7B;uBACW,gBAAc,SACf,CAAA,GAAE,UAAA,2BAAA,CAAA;;;;6EAIA,mBAAiB,EAAA,WAAA,qBAAA,UAAA,iDAAA,YAAA,EAAA,CAAA;AAAA,GAAA;",
+  "names": []
+}

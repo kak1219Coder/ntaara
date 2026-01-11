@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/features/admin/projects-management/projects-management.ts", "src/app/features/admin/projects-management/projects-management.html"],
+  "sourcesContent": ["import { Component } from '@angular/core';\n\n@Component({\n  selector: 'app-projects-management',\n  imports: [],\n  templateUrl: './projects-management.html',\n  styleUrl: './projects-management.scss',\n})\nexport class ProjectsManagementComponent {\n\n}\n", "<p>projects-management works!</p>\n"],
+  "mappings": ";;;;;;;;;;;;AAQM,IAAO,8BAAP,MAAO,6BAA2B;;qCAA3B,8BAA2B;EAAA;yEAA3B,8BAA2B,WAAA,CAAA,CAAA,yBAAA,CAAA,GAAA,OAAA,GAAA,MAAA,GAAA,UAAA,SAAA,qCAAA,IAAA,KAAA;AAAA,QAAA,KAAA,GAAA;ACRxC,MAAA,4BAAA,GAAA,GAAA;AAAG,MAAA,iBAAA,GAAA,4BAAA;AAA0B,MAAA,0BAAA;;;;;sEDQhB,6BAA2B,CAAA;UANvC;uBACW,2BAAyB,SAC1B,CAAA,GAAE,UAAA,sCAAA,CAAA;;;;6EAIA,6BAA2B,EAAA,WAAA,+BAAA,UAAA,qEAAA,YAAA,EAAA,CAAA;AAAA,GAAA;",
+  "names": []
+}

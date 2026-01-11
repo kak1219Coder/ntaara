@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/features/admin/profile-settings/profile-settings.ts", "src/app/features/admin/profile-settings/profile-settings.html"],
+  "sourcesContent": ["import { Component } from '@angular/core';\n\n@Component({\n  selector: 'app-profile-settings',\n  imports: [],\n  templateUrl: './profile-settings.html',\n  styleUrl: './profile-settings.scss',\n})\nexport class ProfileSettingsComponent {\n\n}\n", "<p>profile-settings works!</p>\n"],
+  "mappings": ";;;;;;;;;;;;AAQM,IAAO,2BAAP,MAAO,0BAAwB;;qCAAxB,2BAAwB;EAAA;yEAAxB,2BAAwB,WAAA,CAAA,CAAA,sBAAA,CAAA,GAAA,OAAA,GAAA,MAAA,GAAA,UAAA,SAAA,kCAAA,IAAA,KAAA;AAAA,QAAA,KAAA,GAAA;ACRrC,MAAA,4BAAA,GAAA,GAAA;AAAG,MAAA,iBAAA,GAAA,yBAAA;AAAuB,MAAA,0BAAA;;;;;sEDQb,0BAAwB,CAAA;UANpC;uBACW,wBAAsB,SACvB,CAAA,GAAE,UAAA,mCAAA,CAAA;;;;6EAIA,0BAAwB,EAAA,WAAA,4BAAA,UAAA,+DAAA,YAAA,EAAA,CAAA;AAAA,GAAA;",
+  "names": []
+}
